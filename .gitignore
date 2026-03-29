@@ -1,0 +1,13 @@
+# Frontend and Backend Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Environment Files
+.env
+.env.local
+
+# IDE and OS Files
+.vscode/
+.idea/
+.DS_Store
